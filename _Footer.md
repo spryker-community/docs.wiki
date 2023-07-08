@@ -1,0 +1,1 @@
+The official Spryker Community can be found at [CommerceVerse](https://commerceverse.space/).
