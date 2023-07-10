@@ -2,6 +2,10 @@ Awesome that you are considering organizing a Spryker Developer Hackathon!
 
 # A Comprehensive Guide on Organizing a Spryker Developer Hackathon
 
+After witnessing some great Spryker Hackathons organized by our partner TOWA and with participation from other partners (Valantic, Diva-e, Marmalade, NFQ, Viabirds) you might be considering organizing a Spryker hackathon yourself as well.
+
+We got you covered!
+
 ## Goals
 
 The goal of your hackathon is to have Spryker developers form project groups and deliver working code or a proof-of-concept at the end. As an additional benefit, the developers also get to socialize, meet other developers, and learn new things.
@@ -22,6 +26,8 @@ What you need obviously very much depends on what you need to spend. Mainly venu
 ## Date and Duration
 
 Choose dates that would be convenient for most participants. Consider avoiding major holidays or events that may clash with your hackathon. The duration could be 1 to 3 days, depending on the depth of the projects and available resources. Previously it worked well to have part of the Hackathon take place in the weekend.
+
+Please also consider that there might be other Hackathons taking place. It helps to spread these kinds of events both in terms of dates and location. Please contact the Spryker Community team (community@spryker.com) to ask if they are aware of any other Hackathons being organized so we can coordinate this.
 
 ## Assemble your Team
 
@@ -49,13 +55,21 @@ Ensure the event runs smoothly. Your onsite team should handle any logistical is
 
 For collaboration and collection of the projects code, each team can create a new repository on [github.com/spryker-community](https://github.com/spryker-community). This makes sure that we have a centralized place for community projects and that we also provide continuity across multiple hackathons where people can build upon previous projects.
 
+## Hackathon Project continuation
+
+We'd love for the hackathon projects to live on beyond a single event.
+* Please encourage participants to continue or improve upon [the work of previous hackathons](https://github.com/spryker-community/)
+* In case of new projects: encourage the creation of a new repository on the [Spryker Community GitHub](https://github.com/spryker-community/) for their projects.
+
+In either case: ask them to also document what they've done, provide a summary/presentation of the hackathon results and maybe also even provide some suggestions for future improvements for others (or yourself!) to pickup at the next hackathon.
+
 ## Post-Hackathon Follow-up
 
 After the hackathon, consider hosting a wrap-up meeting to discuss what worked well and areas for improvement. Share the results and achievements from the hackathon with participants, and thank everyone for their participation.
 
 # Some additional tips & tricks:
-* For the wifi: make sure port 22 is open for SSH traffic so developers can push/pull from GitHub (ask us how we know...😱).
-* Make sure to have a working coffee machine or a backup.
+* For the wifi 🛜: make sure port 22 is open for SSH traffic so developers can push/pull from GitHub (ask us how we know...😱).
+* Make sure to have a working coffee machine ☕️ or a backup ⚡️.
 * Have name badges/stickers, at least for day 1
 * The shorter the Hackathon, the more important it is to organize the topics and teams beforehand. You could use Miro to facilitate this and maybe even invite everyone for a online kickoff meeting in the weeks before the event to handle this. If the hackathon itself is only 1 day, you don't want to "waste" 2 hours on this part.
 
