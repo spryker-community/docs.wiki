@@ -1,1 +1,1 @@
-The official Spryker Community can be found at [CommerceVerse](https://commerceverse.space/).
+The official Spryker Community can be found at [CommerceQuest](https://commercequest.space/).
