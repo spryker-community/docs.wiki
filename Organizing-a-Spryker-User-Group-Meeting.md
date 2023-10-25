@@ -9,13 +9,13 @@ To align ourselves, have a consistent image, and make sure your meetup gets the 
 ## How to start:
 - Read through this handy guide to getting started ;)
 - Fill out [this form](https://forms.gle/qRGhcx9BhkfNQQc7A) with your initial information, and we'll be in touch. 
-- Feel free to also let the Spryker Community team know about your interest: You can contact Guido X Jansen or Lauren Kulwicki, or simply send an email to community@spryker.com. We'll be happy to organize a call to answer any questions you might have while getting started.
+- Feel free to also let the Spryker Community team know about your interest: You can simply send an email to community@spryker.com. We'll be happy to organize a call to answer any questions you might have while getting started.
 
 ## What we expect from you as an organizer:
 ### General organization
 - Organize regular meetups. Once every 6 months is a good pace to start with.
 - The meetups should be open to anyone that wants to join.
-- Dates should not overlap with other User Group meetings. You can check the [CommerceQuest event calendar (https://commercequest.space/events/category) and coordinate dates with surrounding User Group organizers.
+- Dates should not overlap with other User Group meetings. You can check the [CommerceQuest event calendar] (https://commercequest.space/events/category) and coordinate dates with surrounding User Group organizers.
 - If you are organizing this as a commercial company, some promotion in exchange for your effort is ok. But the User Group meeting should still be open to visitors and speakers from your competitors. This is encouraged in order to promote the local community cohesion and collaboration.
 - Local organizers are the first point of contact for speakers and attendees, not Spryker or the Spryker Community Team.
 
@@ -26,13 +26,13 @@ To align ourselves, have a consistent image, and make sure your meetup gets the 
 
 ### Agenda recommendations
 - We've found that allowing ~2 hours for a program with optional networking after-hours works well, but of course this is up to you. Here's a sample agenda that worked well for us:
-18:30 - Doors open
-19:00 - Welcome and Introductions
-19:05 - Talk #1 w/ Q&A
-19:35 - Break for food & drinks
-20:00 - Talk #2 w/ Q&A
-20:30 - Closing words & general announcements
-20:45 onwards - Socializing and enjoying eachother's company!
+- 18:30 - Doors open
+- 19:00 - Welcome and Introductions
+- 19:05 - Talk #1 w/ Q&A
+- 19:35 - Break for food & drinks
+- 20:00 - Talk #2 w/ Q&A
+- 20:30 - Closing words & general announcements
+- 20:45 onwards - Socializing and enjoying eachother's company!
 
 ### Announcing the event 
 - Contact community@spryker.com to add your event details to the [CommerceQuest events overview](https://commercequest.space/events/category). Your event post should include information about your event, including the date/time, agenda, topics & speakers, if there is a food & drink offer, the location, and any other relevant information.
