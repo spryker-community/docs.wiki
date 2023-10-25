@@ -21,11 +21,11 @@ Considering you are planning to host a physical event, selecting an appropriate 
 For a hackathon that lasts for 1-3 days, consider the needs of participants over that period. Make arrangements for food and beverages. 
 
 ## Budget
-What you need obviously very much depends on what you need to spend. Mainly venue, catering and addition things that make the event more fun. To give you an indication: Previous events had an operating budget of about 200 euros per participant per day. You can ask participants to cover (part) of this, do it on company budget, or get sponsors to cover this.
+What you need obviously very much depends on what you need to spend. Mainly venue, catering and additional things that make the event more fun. To give you an indication: Previous events had an operating budget of about 200 euros per participant per day. You can ask participants to cover (part) of this, do it on company budget, or get sponsors to cover this.
 
 ## Date and Duration
 
-Choose dates that would be convenient for most participants. Consider avoiding major holidays or events that may clash with your hackathon. The duration could be 1 to 3 days, depending on the depth of the projects and available resources. Previously it worked well to have part of the Hackathon take place in the weekend.
+Choose dates that would be convenient for most participants. Consider avoiding major holidays or events that may clash with your hackathon. The duration could be 1 to 3 days, depending on the depth of the projects and available resources. Previously it worked well to have part of the Hackathon take place over the weekend.
 
 Please also consider that there might be other Hackathons taking place. It helps to spread these kinds of events both in terms of dates and location. Please contact the Spryker Community team (community@spryker.com) to ask if they are aware of any other Hackathons being organized so we can coordinate this.
 
@@ -72,5 +72,6 @@ After the hackathon, consider hosting a wrap-up meeting to discuss what worked w
 * Make sure to have a working coffee machine ☕️ or a backup ⚡️.
 * Have name badges/stickers, at least for day 1
 * The shorter the Hackathon, the more important it is to organize the topics and teams beforehand. You could use Miro to facilitate this and maybe even invite everyone for a online kickoff meeting in the weeks before the event to handle this. If the hackathon itself is only 1 day, you don't want to "waste" 2 hours on this part.
+* If you made it this far and you're more interested than ever in organizing a Spryker Hackathon, get in touch with your Spryker contact person or our Community Team at community@spryker.com and we'll help you take the next steps!
 
 By following these steps, you should be able to plan and execute a successful Spryker Developer Hackathon. Happy planning!
