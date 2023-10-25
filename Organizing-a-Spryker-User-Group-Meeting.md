@@ -15,7 +15,7 @@ To align ourselves, have a consistent image, and make sure your meetup gets the 
 ### General organization
 - Organize regular meetups. Once every 6 months is a good pace to start with.
 - The meetups should be open to anyone that wants to join.
-- Dates should not overlap with other User Group meetings. You can check the [CommerceQuest event calendar] (https://commercequest.space/events/category) and coordinate dates with surrounding User Group organizers.
+- Dates should not overlap with other User Group meetings. You can check the [CommerceQuest events overview](https://commercequest.space/events/category) and coordinate dates with surrounding User Group organizers.
 - If you are organizing this as a commercial company, some promotion in exchange for your effort is ok. But the User Group meeting should still be open to visitors and speakers from your competitors. This is encouraged in order to promote the local community cohesion and collaboration.
 - Local organizers are the first point of contact for speakers and attendees, not Spryker or the Spryker Community Team.
 
