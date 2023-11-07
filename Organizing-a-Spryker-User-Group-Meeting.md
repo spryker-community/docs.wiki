@@ -2,13 +2,13 @@
 
 You want to organize Spryker User Group meetings? Cool! Thank you so much for putting in the time and effort to organize these local meetups and bringing the community together on regular basis. **You are awesome!**
 
-We already have a general [Code of conduct](https://commercequest.space/discussion/27749/community-guidelines-code-of-conduct) for our community. You can refer to this document as organizers of the User Groups.
+We already have a general [Code of Conduct](https://commercequest.space/discussion/27749/community-guidelines-code-of-conduct) for our community. You can refer to this document as organizers of the User Groups.
 
 To align ourselves, have a consistent image, and make sure your meetup gets the attention it deserves, we do have some tips & guidelines for you. If you have any questions/remarks about these, please let us know or submit a change!
 
 ## How to start:
 - Read through this handy guide to getting started ;)
-- get in touch with your Spryker contact person or [fill out this contact form](https://form.asana.com/?k=Ry92V_78RAs3Zxde5AJtJw&d=21158181759478) and we'll help you take the next steps from there!
+- Get in touch with your Spryker contact person or [fill out this contact form](https://form.asana.com/?k=Ry92V_78RAs3Zxde5AJtJw&d=21158181759478) and we'll help you take the next steps from there!
 
 ## What we expect from you as an organizer:
 ### General organization
