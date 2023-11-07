@@ -8,8 +8,7 @@ To align ourselves, have a consistent image, and make sure your meetup gets the 
 
 ## How to start:
 - Read through this handy guide to getting started ;)
-- Fill out [this form](https://forms.gle/qRGhcx9BhkfNQQc7A) with your initial information, and we'll be in touch. 
-- Feel free to also let the Spryker Community team know about your interest: You can simply send an email to community@spryker.com. We'll be happy to organize a call to answer any questions you might have while getting started.
+- get in touch with your Spryker contact person or [fill out this contact form](https://form.asana.com/?k=Ry92V_78RAs3Zxde5AJtJw&d=21158181759478) and we'll help you take the next steps from there!
 
 ## What we expect from you as an organizer:
 ### General organization
