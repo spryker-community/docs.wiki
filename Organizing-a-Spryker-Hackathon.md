@@ -72,6 +72,6 @@ After the hackathon, consider hosting a wrap-up meeting to discuss what worked w
 * Make sure to have a working coffee machine ☕️ or a backup ⚡️.
 * Have name badges/stickers, at least for day 1
 * The shorter the Hackathon, the more important it is to organize the topics and teams beforehand. You could use Miro to facilitate this and maybe even invite everyone for a online kickoff meeting in the weeks before the event to handle this. If the hackathon itself is only 1 day, you don't want to "waste" 2 hours on this part.
-* If you made it this far and you're more interested than ever in organizing a Spryker Hackathon, get in touch with your Spryker contact person or our Community Team at community@spryker.com and we'll help you take the next steps!
+* If you made it this far and you're more interested than ever in organizing a Spryker Hackathon, get in touch with your Spryker contact person or [fill out this contact form](https://form.asana.com/?k=Ry92V_78RAs3Zxde5AJtJw&d=21158181759478) and we'll help you take the next steps!
 
 By following these steps, you should be able to plan and execute a successful Spryker Developer Hackathon. Happy planning!
