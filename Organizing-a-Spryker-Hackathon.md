@@ -25,7 +25,7 @@ Considering you are planning to host a physical event, selecting an appropriate 
 For a hackathon that lasts for 1-3 days, consider the needs of participants over that period. Make arrangements for food and beverages. 
 
 ## Budget
-Haxckathons are not overly complicated or costly to organize. You mainly need a venue, catering and maybe additional things that make the event more fun. To give you an indication: Previous events had an operating budget of about 200 euros per participant per day. You can ask participants to cover (part) of this, do it on company budget, or get sponsors to cover this.
+Haxckathons are not overly complicated or costly to organize. You mainly need a venue, catering and maybe additional things that make the event more fun. To give you an indication: Previous events had an operating budget of about 200-250 euros per participant per day (mainly depending on the price of the food you order). You can ask participants to cover (part) of this, do it on company budget, or get sponsors to cover this.
 
 ## Date and Duration
 
@@ -35,7 +35,7 @@ Please also consider that there might be other Hackathons taking place. It helps
 
 ## Assemble your Team
 
-Though Spryker can help with promotion and provide 2-5 developers to participate and assist on-site, the bulk of the organizational tasks will fall on you. It's not rocket science, but you'll need someone to handle various aspects like logistics, catering, and venue setup. Since we already have this setup centrally, we (Spryker) can take care of the general invitation management and registrations, but you're still expected to invite your own employees and local network.
+Though Spryker can help with promotion and provide 2-5 developers to participate and assist on-site, the bulk of the organizational and promotional tasks will fall on you. It's not rocket science, but you'll need someone to handle various aspects like marketing, logistics, catering, and venue setup. Since we already have templates for a landing page and registration forms, we (Spryker) can take care of the that part, but you're still expected to invite your own employees and (local) network.
 
 ## Hackathon Structure
 
