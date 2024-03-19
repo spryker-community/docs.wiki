@@ -2,17 +2,21 @@ Awesome that you are considering organizing a Spryker Developer Hackathon!
 
 # A Comprehensive Guide on Organizing a Spryker Developer Hackathon
 
-After witnessing some great Spryker Hackathons organized by our partner TOWA and with participation from other partners (Valantic, Diva-e, Marmalade, NFQ, Viabirds) you might be considering organizing a Spryker hackathon yourself as well.
+After witnessing some great Spryker Hackathons organized by Spryker itself and/or partner-led hackathons by TOWA (with participation from other partners like Valantic, Diva-e, Marmalade, NFQ and Viabirds) you might be considering organizing a Spryker hackathon yourself as well.
 
-We got you covered!
+**We got you covered!**
 
 ## Goals
 
-The goal of your hackathon is to have Spryker developers form project groups and deliver working code or a proof-of-concept at the end. As an additional benefit, the developers also get to socialize, meet other developers, and learn new things.
+The goal of your hackathon is to have Spryker developers form project groups and deliver working code or a proof-of-concept at the end. As a (quite significant) additional benefit, participants also get to socialize, meet other developers, get inspired and learn new things.
 
 ## Theme
 
 A theme is optional, but can help set the tone and attract a specific audience to your event. Given that your hackathon is for Spryker developers, ensure the theme or challenge you select (if any) is relevant and interesting to them. It should inspire and motivate participants, and result in creative and innovative projects. You have the freedom to choose any theme, as long as it is engaging for Spryker developers.
+
+Examples of previous themes:
+* Spryker Oryx Framework
+* “The one thing”: Double your development speed!
 
 ## Logistics
 
@@ -21,7 +25,7 @@ Considering you are planning to host a physical event, selecting an appropriate 
 For a hackathon that lasts for 1-3 days, consider the needs of participants over that period. Make arrangements for food and beverages. 
 
 ## Budget
-What you need obviously very much depends on what you need to spend. Mainly venue, catering and additional things that make the event more fun. To give you an indication: Previous events had an operating budget of about 200 euros per participant per day. You can ask participants to cover (part) of this, do it on company budget, or get sponsors to cover this.
+Haxckathons are not overly complicated or costly to organize. You mainly need a venue, catering and maybe additional things that make the event more fun. To give you an indication: Previous events had an operating budget of about 200 euros per participant per day. You can ask participants to cover (part) of this, do it on company budget, or get sponsors to cover this.
 
 ## Date and Duration
 
@@ -31,11 +35,11 @@ Please also consider that there might be other Hackathons taking place. It helps
 
 ## Assemble your Team
 
-Though Spryker can help with promotion and provide 2-5 developers to participate and assist on-site, the bulk of the organizational tasks will fall on you. You'll need someone to handle various aspects like logistics, catering, venue setup, and invitation management.
+Though Spryker can help with promotion and provide 2-5 developers to participate and assist on-site, the bulk of the organizational tasks will fall on you. It's not rocket science, but you'll need someone to handle various aspects like logistics, catering, and venue setup. Since we already have this setup centrally, we (Spryker) can take care of the general invitation management and registrations, but you're still expected to invite your own employees and local network.
 
 ## Hackathon Structure
 
-Design the flow of the hackathon, including registration, team formation, kick-off, hacking time, break times, presentations, and awarding. Make sure to include time for socialization and networking.
+Design the flow of the hackathon, including registration, team formation, kick-off, hacking time, break times, presentations, and awarding. Make sure to include time for socialization and networking. We have a Miro template for this that we're happy to share with you.
 
 ## Announcing the Hackathon
 
@@ -53,15 +57,18 @@ Decide on the prizes for the hackathon winners. While the specifics are up to yo
 
 Ensure the event runs smoothly. Your onsite team should handle any logistical issues while the hackathon is ongoing. Ensure participants have everything they need, and keep them updated on timelines and any changes.
 
-For collaboration and collection of the projects code, each team can create a new repository on [github.com/spryker-community](https://github.com/spryker-community). This makes sure that we have a centralized place for community projects and that we also provide continuity across multiple hackathons where people can build upon previous projects.
+For collaboration and collection of the projects code, for each team we can create a new repository on [github.com/spryker-community](https://github.com/spryker-community). This makes sure that we have a centralized place for community projects and that we also provide continuity across multiple hackathons where people can build upon previous projects.
 
 ## Hackathon Project continuation
 
 We'd love for the hackathon projects to live on beyond a single event.
+* All participants should publish their code under the MIT License, making it available for anyone to use or modify. An open-source license empowers our whole community to freely use and build upon the contributions that we experience and create during hackathons.
 * Please encourage participants to continue or improve upon [the work of previous hackathons](https://github.com/spryker-community/)
 * In case of new projects: encourage the creation of a new repository on the [Spryker Community GitHub](https://github.com/spryker-community/) for their projects.
 
 In either case: ask them to also document what they've done, provide a summary/presentation of the hackathon results and maybe also even provide some suggestions for future improvements for others (or yourself!) to pickup at the next hackathon.
+
+As an example: for previous hackathons we created a thread for each team on the [CommerceQuest Hackathon] subforum(https://commercequest.space/categories/hackathons). Happy to do that for your hackathon as well!
 
 ## Post-Hackathon Follow-up
 
