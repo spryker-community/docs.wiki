@@ -26,7 +26,7 @@ For a hackathon that lasts for 1-3 days, consider the needs of participants over
 
 ## Budget
 
-Hackathons are not overly complicated or costly to organize. You mainly need a venue, catering and maybe additional things that make the event more fun. To give you an indication: Previous events had an operating budget of about 150-200 euros per participant per day (mainly depending on the price of the food you order). You can ask participants to cover (part) of this, do it on company budget, or get sponsors to cover this.
+Hackathons are not overly complicated or costly to organize. You mainly need a venue, catering and maybe additional things that make the event more fun. To give you an indication: Previous events had an operating budget of about 100-150 euros per participant per day (mainly depending on the price of the food you order). You can ask participants to cover (part) of this, do it on company budget, or get sponsors to cover this.
 
 ## Date and Duration
 
