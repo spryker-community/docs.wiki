@@ -33,3 +33,46 @@ Suggest to your manager that you would be happy to give everyone a quick summary
 You can also offer to do a bit of employer branding at the event: share your experience on LinkedIn, for example, while wearing your company T-shirt.
 
 And there you have it: a guide to help you persuade your manager to let you attend the next hackathon :grin:
+
+***
+
+# Ready-made template
+
+Below is a copy-paste template suggestion that you can use. Of course the more you can personalize it and relate it tonyour company goals and challenges, the better!
+
+///
+
+Dear [Manager's Name],
+
+I hope this message finds you well. I am writing to discuss an exciting opportunity that has come up, which I believe aligns well with our goals and presents an invaluable learning experience for our team.
+
+Spryker is organizing a hackathon, an event that promises to be both enriching and impactful for our team and our company. This hackathon provides a unique chance for us to engage directly with Spryker experts, collaborate with peers in the industry, and contribute to Spryker's innovation pipeline.
+
+Here are some key points to consider:
+
+* **Face-to-face Learning Experience:** Hackathons offer a hands-on learning experience that cannot be replicated in virtual settings. By teaming up with others and facing real challenges, we can enhance our skills and bring back valuable insights to our work.
+* **Access to Spryker Experts:** Attending the hackathon allows us direct access to key technology stakeholders at Spryker. This presents an invaluable opportunity to deepen our understanding of Spryker's technology and roadmap.
+* **Networking Opportunities:** Engaging with peers who share our interest in Spryker technology is a rare and valuable opportunity. Networking at the hackathon can spark new ideas, collaborations, and inspiration for our own future projects.
+* **Innovation and Recognition:** Participating in the hackathon allows us to contribute to Spryker's innovation pipeline. We can bring in ideas and solutions that could improve Spryker specifically in ways that benefits our own Spryker project.
+
+To be able to attend the event, I need to:
+* Travel/loding for the following days: [dat-range] for a total of [cost]
+* Ticket fee for the event itself: [Price, _most Spryker hackathon events are free!_]
+
+To address any concerns you may have about allocating time to the hackathon, I have proactively considered the following:
+
+* Ensuring there are no conflicting dates with other commitments.
+* Exploring options to delegate tasks or complete them in advance.
+* Illustrating the long-term impact and value of participating in the hackathon.
+
+Furthermore, I am committed to maximizing the benefits of attending the hackathon by:
+
+* Providing a summary of the event during our stand-up meetings to share insights with the team.
+* Engaging in employer branding activities by sharing my experience on LinkedIn and representing our company at the event.
+
+I firmly believe that attending this hackathon will not only benefit me personally but also contribute to our team's growth and success. I am eager to discuss this opportunity further and address any questions or concerns you may have.
+
+Thank you for considering my proposal. I look forward to your feedback.
+
+Warm regards,
+[Your Name]
